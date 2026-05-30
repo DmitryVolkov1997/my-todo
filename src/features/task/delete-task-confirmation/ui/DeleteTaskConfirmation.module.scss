@@ -1,0 +1,46 @@
+.content {
+
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.iconWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  aspect-ratio: 1;
+  margin-bottom: 15px;
+
+  &:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: #fcdde2;
+    border-radius: 50%;
+    z-index: 0;
+  }
+}
+
+.icon {
+  position: relative;
+  color: red;
+  z-index: 1;
+}
+
+.question {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.text {
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 30px;
+}

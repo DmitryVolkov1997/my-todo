@@ -1,0 +1,59 @@
+/* Checkbox.module.css */
+.label {
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  width: 80%;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.input:focus-visible + .customCheckbox {
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.4);
+}
+
+.customCheckbox {
+  width: 22px;
+  height: 22px;
+  border: var(--border);
+  border-radius: 6px;
+  position: relative;
+  transition: 0.2s;
+  box-shadow: var(--shadow);
+}
+
+/* фон */
+.input:checked + .customCheckbox {
+  background: #4f46e5;
+  border-color: #4f46e5;
+}
+
+/* галочка */
+.input:checked + .customCheckbox::after {
+  content: '';
+
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  width: 5px;
+  height: 10px;
+
+  border: solid white;
+  border-width: 0 2px 2px 0;
+
+  transform: translate(-50%, -60%) rotate(45deg);
+}
+

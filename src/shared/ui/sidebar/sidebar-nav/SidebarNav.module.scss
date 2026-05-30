@@ -1,0 +1,22 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 16px;
+}
+
+.item {
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  column-gap: 15px;
+  padding: 15px 17px;
+}
+
+.linkActive {
+  background-color: rgba(0, 122, 255, 0.1);
+  color: var(--color-blue);
+  border-radius: var(--border-radius);
+}

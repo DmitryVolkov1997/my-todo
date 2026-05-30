@@ -1,0 +1,26 @@
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.total,
+.delete {
+  font-weight: 600;
+}
+
+.delete {
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--border-radius);
+  padding: 6px 9px;
+  transition: all .22s ease-in-out;
+
+  &:hover {
+    background-color: red;
+    border: var(--border);
+    color: var(--color-light-gray);
+  }
+}
+

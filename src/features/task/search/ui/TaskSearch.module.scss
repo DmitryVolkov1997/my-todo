@@ -1,0 +1,19 @@
+.label {
+  position: relative;
+  max-width: 320px;
+  width: 100%;
+
+  & > .input {
+    width: 100%;
+    padding-left: 33px;
+    box-shadow: var(--shadow);
+  }
+}
+
+.iconSearch {
+  position: absolute;
+  top: 50%;
+  left: 6px;
+  transform: translateY(-50%);
+  color: var(--color-dark-gray);
+}

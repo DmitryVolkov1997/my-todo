@@ -1,0 +1,58 @@
+.form {
+  margin-bottom: 35px;
+  max-width: 1024px;
+}
+
+.row {
+  position: relative;
+}
+
+.addButton {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  background-color: var(--color-blue);
+  color: var(--color-light-gray);
+  border-radius: var(--border-radius);
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color .22s ease-in-out;
+
+  &:hover {
+    background-color: color-mix(in oklab, var(--color-blue), black 15%);
+  }
+
+  &.disabled {
+    background-color: color-mix(in oklab, var(--color-light-gray), black 5%);
+    cursor: not-allowed;
+    color: var(--color-dark-gray);
+  }
+}
+
+.input {
+  width: 100%;
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.input.error {
+  border: 1px solid red;
+
+  &:focus {
+    border: 1px solid red;
+    outline: 1px solid red;
+  }
+}
+
+.errorText {
+  position: absolute;
+  bottom: -20px;
+  color: red;
+  font-weight: 500;
+  font-size: 15px;
+}
